@@ -8,6 +8,10 @@ applied to how the skills behave.
 
 ## [Unreleased]
 
+## [0.9.0] - 2026-11-29
+
+Adds the lesson skill, which plans and builds a lesson with you, and an animated page that lesson and deck can build in.
+
 ### Added
 
 - lesson: plans one lesson with you, for any audience, presented live or recorded, then builds it. It reads your material and style guide, asks whether the lesson is part of a series and reads the neighbouring lessons' plan; then, one small step at a time, it proposes the big message and the first-level blocks, the indivisible concepts, their order, how to explain each one around a single master image, and the moments that check the audience is following. Before anything is built, it checks every fact and figure at its original source and has the plan read by a reader who never saw the conversation; you approve a compact timeline, one line per concept, not a script. Then it builds the riskiest part first for you to see and approve, builds the rest the same way, and returns your review fixes slide by slide with what you need to check. It runs only when called by name, by you or another skill.
@@ -17,7 +21,6 @@ applied to how the skills behave.
 ### Changed
 
 - deck, essay: a lesson is pointed to the lesson skill.
-
 - deck, essay: other skills can now call them by name, not only you. Each still runs only when called by name and never starts from a request's subject alone; if it does start that way, it first offers itself and steps aside if you decline.
 - README: rewritten for new users, with what each skill gives you, how a session goes, usage examples, install steps and a short FAQ.
 
