@@ -1,7 +1,6 @@
 ---
 name: deck
-description: "Plans a presentation that must get a message across, presented or read alone: the idea, the arc and every slide's text, then the visual, then the build. Not for agendas, status updates or settled slides."
-disable-model-invocation: true
+description: "Plans a presentation that must get a message across, presented or read alone: the idea, the arc and every slide's text, then the visual, then the build. Not for agendas, status updates or settled slides. Runs only when called by name, by the user or another skill."
 ---
 
 # Deck
@@ -12,7 +11,7 @@ Talk to the user in their language, and write every proposal in it.
 
 ## Starting
 
-The skill runs only when the user calls it. A request that is out of scope, from the start or midway: say so in one line, naming the essay skill for a text in prose, and offer to go on without this skill; if the user wants the skill anyway, go on with it. Otherwise, go to step 1.
+The skill runs only when called by name, by the user or by another skill. A request that names only a subject, not the skill: offer the skill first in one short message (what it does differently, what it costs, your recommendation); if the user declines, handle the request without it and don't offer it again in this conversation. A request that is out of scope, from the start or midway: say so in one line, naming the essay skill for a text in prose, and offer to go on without this skill; if the user wants the skill anyway, go on with it. Otherwise, go to step 1.
 
 ## Rules for every step
 

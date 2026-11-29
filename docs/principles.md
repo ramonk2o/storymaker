@@ -32,14 +32,14 @@ Each skill adds a section here when it is created, with the principles that appl
 
 ### deck
 
-- **Started only by its command.** The deck runs only when the user calls it, so whether a deck gets planned is the user's choice, not a description's; the offer of principle 2 doesn't apply, and its description only tells the user what it does.
+- **Started only by its name.** The deck runs only when the user or another skill calls it by name, so that other skills can start it and whether a deck gets planned is a caller's choice, not a description's; its description says so. If it still starts from a subject alone, the offer of principle 2 applies.
 - **Where its gates sit.** Gate 1 closes the text of every slide before any visual work, because what the audience understands and remembers is decided by that text, and a visual planned on text that later moves is thrown away. Gate 2 closes the visual concept, the plan of how each slide is illustrated and the text changes it asks for, before the build, because a built deck costs the most to redo.
 - **The checks read the text.** The stress test runs on the arc and the cold reader on the full slide text, both before the visual, because a flaw in the story found after the build costs the visual and the build with it. After the build, the user judges.
 - **One visual approach.** Each kind of information gets the form that shows it (a sequence as a flow, a comparison side by side, a set as dots, nested groups as nested circles, an abstract idea as a metaphor), the same kind the same way across the deck, because a slide that solves its visual alone turns the deck into a collage.
 
 ### essay
 
-- **Started only by its command.** The essay runs only when the user calls it, so whether a text gets planned is the user's choice, not a description's; the offer of principle 2 doesn't apply, and its description only tells the user what it does.
+- **Started only by its name.** The essay runs only when the user or another skill calls it by name, so that other skills can start it and whether a text gets planned is a caller's choice, not a description's; its description says so. If it still starts from a subject alone, the offer of principle 2 applies.
 - **Where its gate sits.** One gate, on the outline of every paragraph with a sample passage in the chosen voice, before writing, because the argument's order and weight are decided in the outline, a text written on an outline that later moves is rewritten whole, and a voice is judged on real sentences, not on a description of it.
 - **The checks read the outline.** The stress test runs on the arc and the cold reader on the paragraph outline, both before writing, because a flaw in the argument found in the written text costs the draft. After writing, the user judges.
 - **Traits, never passages.** A voice taken from an author is a few observable traits of their writing (tone, sentence rhythm, how they argue, how they use examples), imitated in new sentences, because the text must be the user's: no passage of theirs is reproduced or closely paraphrased, and no signature phrase is used.
