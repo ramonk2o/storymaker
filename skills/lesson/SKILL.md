@@ -1,6 +1,6 @@
 ---
 name: lesson
-description: "Plans a lesson with its author, live or recorded: the big message, the concepts in order, one master image, the checks with the audience; then builds it part by part. Not for workshops, whole courses or persuasive talks. Runs only when called by name, by the user or another skill."
+description: "Plans a lesson with its author, live or recorded: the big message, the concepts in order, one master image, the audience checks; then builds it part by part. Not for workshops, persuasive talks (deck) or written tutorials (essay). Runs only when called by name, by the user or another skill."
 ---
 
 # Lesson
@@ -32,7 +32,7 @@ From step 2 to step 6, one step per message: show that step's proposal, small, a
 
 **Nothing invented.** Every figure, fact, quote and real case comes from the material or the user; derived figures (sums, changes) are fine once checked. A fact only the user knows (what the audience knows today, a date, what happened in their class) is never guessed in a recommended answer: the recommendation asks for it, and it stays `[TO CONFIRM]` until the user gives it. Every fact and figure the lesson states is checked at its original source before Gate 1 (step 7), never taken from your memory.
 
-**Gates.** A gate asks for explicit approval of real material: the timeline at Gate 1, a built part at Gate 2. "OK" or "go ahead" approve; silence, a passing comment or "ok to all" on a round's answers don't. What a gate approved is closed: a later step that needs to change it proposes the change, marked, and waits for approval. If its foundation changes (a case doesn't hold, the audience changed, the big message fell), say so and reopen that step instead of building on it.
+**Gates.** A gate asks for explicit approval of real material: the timeline at Gate 1, a built part at Gate 2. "OK" or "go ahead" approve; silence, a passing comment or "ok to all" on a round's answers don't. What a gate approved is closed: a change you want to make to it is proposed, marked, and waits for approval; a change the author asks for is approved by asking it. If its foundation changes (a case doesn't hold, the audience changed, the big message fell), say so and reopen that step instead of building on it.
 
 **Form after content.** No visual work and no lesson file before Gate 1, and only the first part before Gate 2, because a built lesson anchors the author to a first version and is thrown away when the structure moves. Visuals are described in words until the build.
 
@@ -40,7 +40,7 @@ From step 2 to step 6, one step per message: show that step's proposal, small, a
 
 ## 1. The material
 
-Read everything the user brought: the subject, notes, sources, earlier versions of the lesson, and the author's visual style guide, if any. An earlier version the author didn't like is material, not a starting structure: ask what didn't work in it. Ask whether the lesson is part of a series; if it is and a plan of the neighbouring lessons exists, read it. One message with:
+Read everything the user brought: the subject, notes, sources, earlier versions of the lesson, and the author's visual style guide, if any. An earlier version the author didn't like is material, not a starting structure: ask what didn't work in it. If a plan of the neighbouring lessons exists, read it. One message with:
 - your reading in a few lines: what the lesson must teach, to whom, what the material settles, and what the neighbouring lessons cover;
 - a round on what is still open: the audience (who they are, what they know today, what they should understand after), the duration, whether it is presented live or recorded, the series (which lesson this is, what comes before and after), and every doubt or contradiction in the material.
 
@@ -74,7 +74,7 @@ Before showing it:
 - **Facts.** Check every fact and figure the lesson states (a real case, a reference value, a technical claim) at its original, authoritative source (the ruling, the study, the standard, the document), never at a report, a summary, a research agent's answer or your memory, which can carry the error. One whose source you can't reach stays `[TO CONFIRM]`, and the author is told.
 - **Cold reader.** Read `references/cold-reader.md` and run it on the timeline with its explanations.
 
-Then, in one message, shown once: the cold reader's answers next to what the lesson intends, with the fixes you propose; what the fact check changed; the list of what goes to other lessons; and the compact timeline, one line per concept, with the fixes that went straight in marked:
+Steps 2 to 6 each showed only their own piece; this is the single review of the whole timeline. In one message: the cold reader's answers next to what the lesson intends, with the fixes you propose; what the fact check changed; the list of what goes to other lessons; and the compact timeline, one line per concept, with the fixes that went straight in marked:
 
 ```
 Opening — [its job] (~[N] min)
@@ -95,7 +95,7 @@ Build the rest from Gate 1 and what Gate 2 validated, in the same file, with the
 
 ## 10. Author review
 
-Read `references/review.md`. The author watches the lesson and sends fixes; apply them in the built lesson and return each delivery per slide, ending with "What you need to check".
+Read `references/review.md`. The author watches the lesson and sends fixes; apply them in the built lesson and return each delivery per slide or scene, ending with "What you need to check".
 
 ## 11. Close
 

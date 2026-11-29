@@ -36,7 +36,7 @@ Answer only from what is in front of you; don't guess what the author meant.
 
 ## Using the answers
 
-Show the answers next to what the lesson intends: the molecule, and what the audience should understand after (steps 1 and 2). Where they diverge, the timeline is at fault, not the reader: propose the fix, such as a missing atom between two others, a word to explain earlier or replace, an image that misleads, or a check placed before what it needs. A fix that changes no decision goes straight into the timeline, marked, so the author sees it at Gate 1; one that changes what a concept means is the author's call.
+Where the answers diverge from what the lesson intends (the molecule, and what the audience should understand after), the timeline is at fault, not the reader: propose the fix, such as a missing atom between two others, a word to explain earlier or replace, an image that misleads, or a check placed before what it needs. A fix that changes no decision goes straight in; one that changes what a concept means is the author's call.
 
 ## After the build
 
