@@ -93,7 +93,7 @@ Auto-update is off by default for marketplaces outside Anthropic's. To turn it o
 
 **Will it write in my voice?** The essay skill proposes a sample passage first, in a register you pick, in your own texts, or in traits it researches from an author. It never copies passages.
 
-**What tools do the deck and lesson skills build with?** Whatever your session has. The lesson skill also brings its own format: an animated page with step and block controls, captions, continuous play and speed, exported at the end as one HTML file that runs offline.
+**What tools do the deck and lesson skills build with?** Whatever your session has. Both also bring their own format: an animated page with step and block controls, captions, continuous play and speed, exported at the end as one HTML file that runs offline. In a deck, each slide's text stays on screen in an area of its own, apart from the animation.
 
 ## Status
 

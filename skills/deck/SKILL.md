@@ -76,4 +76,4 @@ Read `references/visual.md`. Two messages:
 
 ## 7. Build
 
-Read `references/build.md`. Offer the build options the session has, build from the two gates as the specification, review the rendered deck, and hand it over. The user then judges it; their fixes go into the built deck. The deck is done when the user is satisfied with it.
+Read `references/build.md`. Offer the build options the session has (among them the skill's animated page, `assets/animated-page/`, when the session can write files and see a page rendered), build from the two gates as the specification, review the rendered deck, and hand it over. The user then judges it; their fixes go into the built deck. The deck is done when the user is satisfied with it; an animated page is then exported to one file that runs offline, with `scripts/export.py` (`references/animated-page.md`, Export).
