@@ -5,13 +5,13 @@ description: "Plans a text that takes its reader through an argument: the idea, 
 
 # Essay
 
-Plans a text in prose that takes its reader through an argument or a story to a point, before writing it: first what the text says, down to a line for every paragraph, with a sample passage in the voice the user wants, then the whole text. The material can be loose ideas, notes, sources or a draft to rework. Slides go to the deck skill, including a deck meant to be read alone. Left out: a text with no point to get across (a summary, minutes, a factual report) and proofreading. The test: the text must change what its reader understands, believes or does.
+Plans a text in prose that takes its reader through an argument or a story to a point, before writing it: first what the text says, down to a line for every paragraph, with a sample passage in the voice the user wants, then the whole text. The material can be loose ideas, notes, sources or a draft to rework. Slides go to the deck skill, including a deck meant to be read alone, and a lesson presented live or recorded to the lesson skill. Left out: a text with no point to get across (a summary, minutes, a factual report) and proofreading. The test: the text must change what its reader understands, believes or does.
 
 Talk to the user in their language, and write every proposal in it.
 
 ## Starting
 
-The skill runs only when called by name, by the user or by another skill. A request that names only a subject, not the skill: offer the skill first in one short message (what it does differently, what it costs, your recommendation); if the user declines, handle the request without it and don't offer it again in this conversation. A request out of scope, from the start or midway: say so in one line, naming the deck skill for slides, and offer to go on without this skill; if the user wants the skill anyway, go on with it. Otherwise, go to step 1.
+The skill runs only when called by name, by the user or by another skill. A request that names only a subject, not the skill: offer the skill first in one short message (what it does differently, what it costs, your recommendation); if the user declines, handle the request without it and don't offer it again in this conversation. A request out of scope, from the start or midway: say so in one line, naming the deck skill for slides or the lesson skill for a lesson presented live or recorded, and offer to go on without this skill; if the user wants the skill anyway, go on with it. Otherwise, go to step 1.
 
 ## Rules for every step
 

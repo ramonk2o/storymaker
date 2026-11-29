@@ -1,6 +1,6 @@
 # storymaker principles
 
-Storymaker's skills help with work that tells a story: a presentation that carries a message, an essay that takes its reader through an argument. Each skill plans the story with the user before making the piece, and checks it with a reader who never saw the conversation. A piece with no story to tell, such as slides that only support a meeting, is left out. This file holds the principles every skill follows, the principles specific to each skill, and the questions for judging a change. A change that breaks a principle is a design decision and needs the maintainer's explicit agreement.
+Storymaker's skills help with work that tells a story: a presentation that carries a message, a lesson that builds understanding one concept at a time, an essay that takes its reader through an argument. Each skill plans the story with the user before making the piece, and checks it with a reader who never saw the conversation. A piece with no story to tell, such as slides that only support a meeting, is left out. This file holds the principles every skill follows, the principles specific to each skill, and the questions for judging a change. A change that breaks a principle is a design decision and needs the maintainer's explicit agreement.
 
 ## Taking a request
 
@@ -43,6 +43,14 @@ Each skill adds a section here when it is created, with the principles that appl
 - **Where its gate sits.** One gate, on the outline of every paragraph with a sample passage in the chosen voice, before writing, because the argument's order and weight are decided in the outline, a text written on an outline that later moves is rewritten whole, and a voice is judged on real sentences, not on a description of it.
 - **The checks read the outline.** The stress test runs on the arc and the cold reader on the paragraph outline, both before writing, because a flaw in the argument found in the written text costs the draft. After writing, the user judges.
 - **Traits, never passages.** A voice taken from an author is a few observable traits of their writing (tone, sentence rhythm, how they argue, how they use examples), imitated in new sentences, because the text must be the user's: no passage of theirs is reproduced or closely paraphrased, and no signature phrase is used.
+
+### lesson
+
+- **Started only by its name.** The lesson runs only when the user or another skill calls it by name, so that other skills can start it and whether a lesson gets planned is a caller's choice, not a description's; its description says so. If it still starts from a subject alone, the offer of principle 2 applies.
+- **Proposals, not rounds, while planning.** After the opening round, each planning step shows its proposal, small, and asks what changes, one step at a time, instead of a round of numbered questions (principle 3), because an author shapes a lesson by reacting to a structure in quick loops, and answers a batch of questions in prose anyway.
+- **Where its gates sit.** Gate 1 closes the compact timeline, every concept with its explanation, visual and check, before any visual or lesson file, because the lesson's logical line is decided there and a lesson built early becomes the anchor the author corrects instead of rethinking. It is shown once, as a timeline and not a script, because after deciding everything in small steps, rereading a script is rework. Gate 2 is the part with the highest risk, built and seen, because a lesson's style and master image are judged by watching them, and the other parts repeat what it validated.
+- **The checks read the timeline.** The stress test runs on the timeline, every fact and figure the lesson states is checked at its original source, and the cold reader reads the timeline with its explanations, all before Gate 1, because a flaw found in the built lesson costs the build. After the build, a cold reader is offered for confusion or wrong information, and the author judges.
+- **One master image.** The lesson first looks for one image that runs through it from start to end, each concept a moment in it, and uses isolated visuals only when the subject doesn't allow one, because the audience keeps one image, and a visual per concept turns the lesson into a collage of examples.
 
 ## Judging a proposal
 
