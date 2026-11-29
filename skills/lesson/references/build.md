@@ -10,7 +10,7 @@ Used in steps 8 and 9.
 
 ## Parts
 
-Split the timeline into parts the author can watch in one sitting, each a run of blocks. The part with the highest risk goes first: usually where the master image is born or the densest concepts sit, because if it doesn't work, the parts that depend on it change too. Say which part and why in one line.
+Split the timeline into parts the author can watch in one sitting, each a run of blocks. The part with the highest risk goes first: usually where the master image is born or the densest concepts sit, because if it doesn't work, the parts that depend on it change too. Even a short lesson is split, so that Gate 2 judges its riskiest part, not the whole lesson. Say which part and why in one line.
 
 ## Building
 
@@ -18,7 +18,7 @@ Gate 1 is the specification: the concepts in order, each with its explanation, v
 
 - **Style.** The author's visual style guide binds every part. Without one, propose a style in the first part itself instead of asking about it, because a style is judged faster by seeing it.
 - **A concept with no clear way to show it:** offer three ways, numbered, one recommended, and build the one the author picks.
-- **Script.** Any script you write to build from is internal; the built lesson is the source of truth, so don't keep a script in sync or ask the author to review it.
+- **What is said.** The speech lives in the built lesson, as captions or speaker notes, its single source of truth. Any script you write to build from is internal: don't keep it in sync or show it for review.
 
 ## Reviewing the rendered part
 
