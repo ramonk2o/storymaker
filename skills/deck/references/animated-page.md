@@ -45,12 +45,12 @@ The speed control (0.75× to 2×) applies to everything: `later` and `hold` divi
 
 ## Title and summary screens
 
-`p.title(kicker, title, subtitle)` shows a title screen; `p.summary(kicker, heading, [items])` shows numbered items one by one. The slide's text area and the scene fade out while either is on, so use them only for a slide whose approved text they show whole and that has no animation: a cover or a closing as a title screen, a slide whose body is a list as a summary. A step that shows one sets `shown = null`, so the next slide's text fades back in.
+`p.title(kicker, title, subtitle)` shows a title screen; `p.summary(kicker, heading, [items])` shows numbered items one by one. The slide's text area and the scene fade out while either is on, so use them only for a slide whose approved text they show whole and that has no animation: a cover or a closing as a title screen, a slide whose body is a list as a summary. A cover or closing whose approved text doesn't fit those slots is a normal slide. A step that shows one sets `shown = null`, so the next slide's text fades back in.
 
 ## Screen rules
 
 - **Nothing written over the animation.** The slide's text goes in its area, what is said in the captions. Text inside the scene is a label that is part of the image (the name of a part, a figure the animation shows); sentences go in the text area or the captions.
-- **Nothing hidden behind the captions or the controls.** The stage, the captions and the controls are three rows that never overlap, and inside the stage the text area and the scene never overlap; keep every layer of the scene inside its area of `#stage` (no `position: fixed`). Check it rendered at 16:9 and on a narrow screen (`build.md`, Reviewing the rendered deck).
+- **Nothing hidden behind the captions or the controls.** The stage, the captions and the controls are three rows that never overlap, and inside the stage the text area and the scene never overlap; keep every layer of the scene inside its area of `#stage` (no `position: fixed`). Check it rendered at 16:9 and on a narrow screen (`build.md`, Reviewing the rendered deck). An approved body that doesn't fit its area at a legible size isn't shrunk further or cut: propose a shorter text to the user, since the text was closed at Gate 1.
 - **Offline.** Every font, library, image and sound is a local file in the folder; no link points to the internet.
 
 ## The look
