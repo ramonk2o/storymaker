@@ -10,6 +10,7 @@ applied to how the skills behave.
 
 ### Changed
 
+- deck, essay: other skills can now call them by name, not only you. Each still runs only when called by name and never starts from a request's subject alone; if it does start that way, it first offers itself and steps aside if you decline.
 - README: rewritten for new users, with what each skill gives you, how a session goes, usage examples, install steps and a short FAQ.
 
 ## [0.8.0] - 2026-11-20

@@ -17,7 +17,7 @@ Most AI-made slides and texts start from a blank page and a vague prompt. Storym
 
 ## How it works
 
-1. **You call the skill** with whatever you have: a topic, notes, a draft.
+1. **You (or another skill) call the skill** with whatever you have: a topic, notes, a draft.
 2. **It asks a few questions at a time** (up to five), each with a recommended answer, so you only confirm or correct. For example: "ok to all, except 3".
 3. **It plans the story in writing**, then has it read by a reader who never saw the conversation. If that reader gets lost, the plan is fixed before anything is made.
 4. **You approve the text.** Nothing moves on without a clear "OK".
@@ -54,7 +54,7 @@ A first round looks like this:
 
 You answer "ok to all", or correct the ones you disagree with.
 
-You call the skills yourself; they never start on their own.
+You call the skills by name, and so can other skills; they don't start from a topic alone.
 
 ## Install
 
