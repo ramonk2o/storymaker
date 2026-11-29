@@ -1,6 +1,6 @@
 # Storymaker
 
-A plugin of skills for work that tells a story (decks and essays): each plans the story with the user before making the piece.
+A plugin of skills for work that tells a story (decks, lessons and essays): each plans the story with the user before making the piece.
 
 ## Maintenance with sensei
 
