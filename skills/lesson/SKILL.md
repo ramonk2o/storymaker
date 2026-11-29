@@ -87,7 +87,7 @@ No script for the author to review: what is said lives in the built lesson (as c
 
 ## 8. First part — Gate 2
 
-Read `references/build.md`. Offer the build options the session has, recommend one, split the lesson into parts, even a short one, and build the part with the highest risk first. Gate 2 is that part, built and seen by the author, not a description of it.
+Read `references/build.md`. Offer the build options the session has, recommend one (the skill's animated page, `assets/animated-page/`, when the session can write files and see a page rendered), split the lesson into parts, even a short one, and build the part with the highest risk first. Gate 2 is that part, built and seen by the author, not a description of it.
 
 ## 9. The other parts
 
@@ -99,4 +99,4 @@ Read `references/review.md`. The author watches the lesson and sends fixes; appl
 
 ## 11. Close
 
-Offer a cold reader on the built lesson, for confusion or wrong information (`references/cold-reader.md`, After the build). Ask whether the author is satisfied or wants more changes. The lesson is done when the author is satisfied with it; no check asks them to prove what the audience remembered.
+Offer a cold reader on the built lesson, for confusion or wrong information (`references/cold-reader.md`, After the build). Ask whether the author is satisfied or wants more changes. The lesson is done when the author is satisfied with it; no check asks them to prove what the audience remembered. An animated page is then exported to one file that runs offline, with `scripts/export.py` (`references/animated-page.md`, Export).

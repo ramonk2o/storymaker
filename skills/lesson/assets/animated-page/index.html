@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson title</title>
+<link rel="stylesheet" href="player.css">
+<link rel="stylesheet" href="lesson.css">
+</head>
+<body>
+<main id="stage">
+  <!-- The scene: everything the lesson animates. The steps in lesson.js change it by turning
+       classes on and off; the player adds the title and summary screens and the captions. -->
+  <svg class="scene" id="scene" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+    <path id="link" d="M 560 450 C 760 300, 940 300, 1100 450" pathLength="1"/>
+    <g id="shape"><circle cx="250" cy="450" r="90"/></g>
+    <g id="target"><rect x="1100" y="360" width="180" height="180" rx="24"/></g>
+    <g id="dots">
+      <circle cx="700" cy="680" r="22"/><circle cx="800" cy="680" r="22"/><circle cx="900" cy="680" r="22"/>
+    </g>
+  </svg>
+</main>
+<script src="player.js"></script>
+<script src="lesson.js"></script>
+</body>
+</html>

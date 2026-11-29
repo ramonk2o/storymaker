@@ -1,0 +1,29 @@
+/* lesson.css — this piece's look and its scene. The tokens set the palette and the font; the
+   rules below style the placeholder scene and are replaced by the lesson's own.
+   Every duration is written as calc(<seconds>*var(--tf)) so the speed control applies to it. */
+
+:root{
+  --bg:#0b0d14; --ink:#eceef4; --muted:#8e95aa; --accent:#f2b45a; --on-accent:#1a1205;
+  --panel:rgba(14,17,28,.82); --line:#272d42; --button:#161b2c; --button-hover:#20273d;
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; --font-title:var(--font);
+}
+/* A local font, if the piece has one (fonts/ in this folder):
+@font-face{font-family:"Piece Sans";src:url("fonts/piece-sans.woff2") format("woff2");font-weight:100 900;}
+:root{--font:"Piece Sans",system-ui,sans-serif}
+*/
+
+/* ---------- placeholder scene: replace with the lesson's ---------- */
+#scene{padding:4% 6%}
+#scene #shape circle{fill:var(--accent)}
+#scene #target rect{fill:none;stroke:var(--ink);stroke-width:8}
+#scene #link{fill:none;stroke:var(--muted);stroke-width:6;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;
+  transition:stroke-dashoffset calc(1.2s*var(--tf)) ease}
+#scene #dots circle{fill:var(--ink)}
+
+/* each element starts hidden; a step turns it on, and the transition carries it to its new state */
+#scene #shape,#scene #target,#scene #dots circle{opacity:0;
+  transition:opacity calc(.7s*var(--tf)) ease, transform calc(.9s*var(--tf)) cubic-bezier(.3,1.3,.5,1)}
+#scene #shape.on,#scene #target.on,#scene #dots circle.on{opacity:1}
+#scene #shape.moved{transform:translateX(220px)}
+#scene #link.on{stroke-dashoffset:0}
+#scene #target.lit rect{stroke:var(--accent)}
