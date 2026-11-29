@@ -6,6 +6,7 @@ Used in steps 8 and 9.
 
 - Look at what this session can actually do to make a lesson: a page with animated or step-by-step scenes, slide-deck artifact types, skills that build presentation files, connectors to apps that make presentations, code that writes a file, and whether you can see the rendered result. Offer only what exists. Facts about a tool (features, limits, syntax) come from its current documentation, not from memory.
 - Judge each option against this lesson: the author's visual style guide, whether it is presented live or recorded, whether it must work without internet, who edits it afterwards and where, and whether you can review it rendered.
+- **The animated page.** When the session can write files and see an HTML page rendered, offer the skill's own format: a page that runs the lesson step by step with motion, captions below the animation, step and block controls, continuous play and speed, exported at close as one file that runs offline (`animated-page.md`, template in `../assets/animated-page/`). Recommend it, unless the lesson must be edited afterwards in a presentation app or follow a template made for one.
 - Offer up to four options, numbered, each with one pro and one con for this lesson, and recommend one with the reason. One option always exists: the approved timeline as a specification the author builds from by hand or in another tool.
 
 ## Parts
@@ -14,7 +15,7 @@ Split the timeline into parts the author can watch in one sitting, each a run of
 
 ## Building
 
-Gate 1 is the specification: the concepts in order, each with its explanation, visual and check. No added concepts, reordered blocks or new examples; a change the build seems to need is a proposal, marked.
+Gate 1 is the specification: the concepts in order, each with its explanation, visual and check. No added concepts, reordered blocks or new examples; a change the build seems to need is a proposal, marked. For an animated page, read `animated-page.md` before building the first part.
 
 - **Style.** The author's visual style guide binds every part. Without one, propose a style in the first part itself instead of asking about it, because a style is judged faster by seeing it.
 - **A concept with no clear way to show it:** offer three ways, numbered, one recommended, and build the one the author picks.
