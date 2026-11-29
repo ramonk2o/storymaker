@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deck title</title>
+<link rel="stylesheet" href="player.css">
+<link rel="stylesheet" href="lesson.css">
+</head>
+<body>
+<main id="stage">
+  <!-- The slide: its approved text in an area of its own, and the scene the deck animates beside
+       it (below it on a narrow screen). The steps in lesson.js fill the text and change the scene
+       by turning classes on and off; the player adds the title and summary screens and the captions. -->
+  <div class="scene slide">
+    <div class="slide-text" id="slide-text" aria-live="polite">
+      <h1 id="slide-title"></h1>
+      <div class="body" id="slide-body"></div>
+    </div>
+    <svg class="art" id="scene" viewBox="0 0 1000 800" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      <path id="link" d="M 430 400 C 520 290, 600 290, 690 400" pathLength="1"/>
+      <g id="shape"><circle cx="150" cy="400" r="80"/></g>
+      <g id="target"><rect x="690" y="320" width="160" height="160" rx="22"/></g>
+      <g id="dots">
+        <circle cx="400" cy="620" r="20"/><circle cx="500" cy="620" r="20"/><circle cx="600" cy="620" r="20"/>
+      </g>
+    </svg>
+  </div>
+</main>
+<script src="player.js"></script>
+<script src="lesson.js"></script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 /* player.css — the frame of the animated page: the stage, the caption band, the controls and
    the title and summary screens. A piece doesn't edit this file; it sets its look by overriding
-   the tokens below in lesson.css. See references/animated-page.md in the lesson skill. */
+   the tokens below in lesson.css. See references/animated-page.md in this skill. */
 
 :root{
   --bg:#0b0d14; --ink:#eceef4; --muted:#8e95aa; --accent:#f2b45a; --on-accent:#1a1205;

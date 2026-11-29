@@ -1,0 +1,106 @@
+/* player.css — the frame of the animated page: the stage, the caption band, the controls and
+   the title and summary screens. A piece doesn't edit this file; it sets its look by overriding
+   the tokens below in lesson.css. See references/animated-page.md in this skill. */
+
+:root{
+  --bg:#0b0d14; --ink:#eceef4; --muted:#8e95aa; --accent:#f2b45a; --on-accent:#1a1205;
+  --panel:rgba(14,17,28,.82); --line:#272d42; --button:#161b2c; --button-hover:#20273d;
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; --font-title:var(--font);
+  --caption-lines:2;   /* the caption band keeps room for this many lines */
+  --tf:1;              /* set by the speed control: multiply every duration by it */
+}
+
+/* Three rows that never overlap: the stage, the captions below it, the controls below them. */
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);overflow:hidden}
+body{display:grid;grid-template-rows:minmax(0,1fr) auto auto;height:100vh;height:100dvh;
+  font-family:var(--font);cursor:pointer;-webkit-user-select:none;user-select:none}
+#stage{grid-row:1;position:relative;min-height:0;overflow:hidden}
+#captions{grid-row:2}
+#hud{grid-row:3}
+
+/* Every layer of the scene fills the stage; nothing is drawn outside it. */
+#stage > *{position:absolute;inset:0;width:100%;height:100%;box-sizing:border-box}
+#stage .scene{transition:opacity calc(.6s*var(--tf)) ease}
+#stage.screen .scene{opacity:0}
+
+/* captions: what is said, below the stage */
+#captions{display:flex;align-items:center;justify-content:center;text-align:center;box-sizing:border-box;
+  padding:6px 16px;min-height:calc(var(--caption-lines)*1.45*clamp(15px,1.7vw,19px) + 12px);pointer-events:none}
+#captions span{max-width:46em;font-size:clamp(15px,1.7vw,19px);line-height:1.45;color:var(--ink);
+  opacity:0;transition:opacity calc(.5s*var(--tf)) ease}
+#captions span.on{opacity:1}
+#captions em{font-style:normal;color:var(--accent)}
+body.nocaptions #captions{display:none}
+
+/* title screen (opening and closing) */
+.screen-title{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+  padding:0 24px;pointer-events:none}
+.screen-title .kicker{font-family:var(--font-title);font-size:clamp(13px,1.5vw,16px);font-weight:600;letter-spacing:.3em;
+  text-transform:uppercase;color:var(--accent);opacity:0;transform:translateY(12px);
+  transition:opacity calc(.9s*var(--tf)) ease, transform calc(.9s*var(--tf)) ease}
+.screen-title .big{font-family:var(--font-title);font-size:clamp(36px,7.5vw,100px);font-weight:700;letter-spacing:-.02em;
+  line-height:1.05;margin:.25em 0 .2em;opacity:0;transform:translateY(16px);
+  transition:opacity calc(1s*var(--tf)) ease calc(.15s*var(--tf)), transform calc(1s*var(--tf)) ease calc(.15s*var(--tf))}
+.screen-title .small{font-size:clamp(16px,2.2vw,24px);font-weight:300;color:var(--muted);opacity:0;
+  transition:opacity calc(1s*var(--tf)) ease calc(.35s*var(--tf))}
+.screen-title.on .kicker,.screen-title.on .big,.screen-title.on .small{opacity:1;transform:none}
+
+/* summary screen: the closing of a block, in numbered items */
+.screen-summary{display:flex;flex-direction:column;justify-content:center;margin:auto;padding:24px;
+  max-width:760px;pointer-events:none;opacity:0;transform:translateY(14px);
+  transition:opacity calc(.8s*var(--tf)) ease, transform calc(.8s*var(--tf)) ease}
+.screen-summary.on{opacity:1;transform:none}
+.screen-summary .kicker{font-family:var(--font-title);font-size:13px;font-weight:600;letter-spacing:.28em;
+  text-transform:uppercase;color:var(--accent)}
+.screen-summary h2{font-family:var(--font-title);margin:8px 0 18px;font-size:clamp(24px,3vw,36px);font-weight:500}
+.screen-summary ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px}
+.screen-summary li{display:flex;gap:14px;align-items:baseline;font-size:clamp(16px,1.8vw,20px);line-height:1.4;
+  opacity:0;transform:translateX(-10px);transition:opacity calc(.6s*var(--tf)) ease, transform calc(.6s*var(--tf)) ease}
+.screen-summary li.in{opacity:1;transform:none}
+.screen-summary li .n{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px;
+  font-weight:600;color:var(--accent);border:1px solid var(--accent);transform:translateY(-2px)}
+
+/* controls */
+#hud{width:min(980px,calc(100% - 32px));margin:0 auto 12px;box-sizing:border-box;display:flex;flex-direction:column;gap:10px;
+  padding:12px 16px 10px;border-radius:14px;background:var(--panel);border:1px solid var(--line);cursor:default;
+  transition:opacity .5s ease}
+body.idle #hud:not(:hover){opacity:.2}
+body.idle{cursor:none}
+#hud button{font:inherit;color:var(--ink);background:var(--button);border:1px solid var(--line);border-radius:9px;
+  cursor:pointer;transition:background .2s, border-color .2s}
+#hud button:hover{background:var(--button-hover)}
+#hud button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#hud .row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.nav{width:34px;height:32px;font-size:20px;line-height:1;flex:none;display:grid;place-items:center;padding:0}
+.nav.wide{width:42px;font-size:13px;font-weight:600;letter-spacing:.04em}
+#play.on,#cc.on,#speed button.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+#cc{color:var(--muted)}
+#count{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap;min-width:44px;text-align:center}
+#where{flex:1;min-width:0;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-left:6px}
+#where b{font-weight:700;color:var(--accent)}
+#timeline{min-width:0;display:flex;gap:8px}
+.block{min-width:0;display:flex;flex-direction:column;gap:5px}
+#hud .block .label{font-size:12px;font-weight:700;color:var(--muted);background:none;border:0;padding:0;text-align:left;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#hud .block .label:hover{color:var(--ink);background:none}
+#hud .block.cur .label{color:var(--accent)}
+.ticks{display:flex;gap:2px;height:22px;align-items:center}
+.tick{flex:1;min-width:3px;height:100%;display:flex;align-items:center;cursor:pointer}
+.tick::before{content:"";display:block;width:100%;height:6px;border-radius:2px;background:var(--line);transition:height .15s, background .2s}
+.tick.done::before{background:color-mix(in srgb, var(--accent) 45%, var(--line))}
+.tick.on::before{background:var(--accent);height:12px}
+.tick:hover::before{height:12px;background:var(--ink)}
+#tip{position:fixed;pointer-events:none;transform:translate(-50%,-100%);background:var(--bg);border:1px solid var(--line);
+  font-size:12px;padding:5px 9px;border-radius:7px;white-space:nowrap;opacity:0;transition:opacity .12s;z-index:2}
+#tip.on{opacity:1}
+#speed{display:flex;align-items:center;gap:6px;flex:none}
+#speed span{font-size:11px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+#speed button{height:30px;padding:0 8px;font-size:12px;font-variant-numeric:tabular-nums}
+
+@media (max-width:720px){
+  #hud{width:calc(100% - 16px);margin-bottom:8px;padding:10px 10px 8px}
+  .block .label,#where,#speed span,#prevBlock,#nextBlock{display:none}
+  #hud .row{gap:6px;justify-content:space-between}
+  #speed{gap:3px}
+  #speed button{padding:0 5px;font-size:11px;height:28px}
+}

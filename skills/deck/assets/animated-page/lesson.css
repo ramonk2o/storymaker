@@ -1,0 +1,48 @@
+/* lesson.css — this piece's look, its slide layout and its scene. The tokens set the palette and
+   the font; the slide rules keep the text and the animation apart; the rules below them style the
+   placeholder scene and are replaced by the deck's own.
+   Every duration is written as calc(<seconds>*var(--tf)) so the speed control applies to it. */
+
+:root{
+  --bg:#0b0d14; --ink:#eceef4; --muted:#8e95aa; --accent:#f2b45a; --on-accent:#1a1205;
+  --panel:rgba(14,17,28,.82); --line:#272d42; --button:#161b2c; --button-hover:#20273d;
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; --font-title:var(--font);
+}
+/* A local font, if the piece has one (fonts/ in this folder):
+@font-face{font-family:"Piece Sans";src:url("fonts/piece-sans.woff2") format("woff2");font-weight:100 900;}
+:root{--font:"Piece Sans",system-ui,sans-serif}
+*/
+
+/* ---------- the slide: the text in its own area, the animation beside it, never over it ---------- */
+.slide{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-rows:minmax(0,1fr);grid-template-areas:"text art";
+  gap:clamp(16px,3vw,56px);padding:clamp(16px,4vw,64px) clamp(16px,5vw,88px)}
+.slide-text{grid-area:text;align-self:center;min-width:0;opacity:0;transform:translateY(10px);
+  transition:opacity calc(.7s*var(--tf)) ease, transform calc(.7s*var(--tf)) ease}
+.slide-text.in{opacity:1;transform:none}
+.slide-text h1{font-family:var(--font-title);font-size:clamp(22px,3.1vw,52px);font-weight:700;line-height:1.12;
+  letter-spacing:-.01em;margin:0 0 .55em}
+.slide-text .body{font-size:clamp(16px,1.7vw,28px);line-height:1.45;color:var(--muted)}
+.slide-text .body p{margin:0 0 .6em}
+.slide-text .body ul{margin:0;padding-left:1.1em}
+.slide-text .body li{margin-bottom:.35em}
+.slide-text em{font-style:normal;color:var(--accent)}
+.slide .art{grid-area:art;width:100%;height:100%;min-width:0;min-height:0}
+/* a tall screen puts the text above the animation */
+@media (max-aspect-ratio:1/1){
+  .slide{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);grid-template-areas:"text" "art"}
+}
+
+/* ---------- placeholder scene: replace with the deck's ---------- */
+#scene #shape circle{fill:var(--accent)}
+#scene #target rect{fill:none;stroke:var(--ink);stroke-width:8}
+#scene #link{fill:none;stroke:var(--muted);stroke-width:6;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;
+  transition:stroke-dashoffset calc(1.2s*var(--tf)) ease}
+#scene #dots circle{fill:var(--ink)}
+
+/* each element starts hidden; a step turns it on, and the transition carries it to its new state */
+#scene #shape,#scene #target,#scene #dots circle{opacity:0;
+  transition:opacity calc(.7s*var(--tf)) ease, transform calc(.9s*var(--tf)) cubic-bezier(.3,1.3,.5,1)}
+#scene #shape.on,#scene #target.on,#scene #dots circle.on{opacity:1}
+#scene #shape.moved{transform:translateX(200px)}
+#scene #link.on{stroke-dashoffset:0}
+#scene #target.lit rect{stroke:var(--accent)}

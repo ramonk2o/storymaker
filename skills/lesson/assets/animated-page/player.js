@@ -1,6 +1,6 @@
 // player.js — the animated page's engine: steps, captions, controls, speed, continuous play,
 // shortcuts and the #N deep link. A piece doesn't edit this file; its content lives in
-// lesson.js and lesson.css. See references/animated-page.md in the lesson skill.
+// lesson.js and lesson.css. See references/animated-page.md in this skill.
 (function(){
 'use strict';
 
