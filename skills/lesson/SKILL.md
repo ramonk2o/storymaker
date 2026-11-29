@@ -87,7 +87,7 @@ No script for the author to review: what is said lives in the built lesson (as c
 
 ## 8. First part — Gate 2
 
-Read `references/build.md`. Offer the build options the session has, recommend one (the skill's animated page, `assets/animated-page/`, when the session can write files and see a page rendered), split the lesson into parts, even a short one, and build the part with the highest risk first. Gate 2 is that part, built and seen by the author, not a description of it.
+Read `references/build.md`. Offer the build options the session has (among them the skill's animated page, `assets/animated-page/`, when the session can write files and see a page rendered), recommend one, split the lesson into parts, even a short one, and build the part with the highest risk first. Gate 2 is that part, built and seen by the author, not a description of it.
 
 ## 9. The other parts
 

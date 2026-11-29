@@ -20,7 +20,7 @@ The template's scene, steps and captions are a placeholder showing the shape; re
 - `caption`: what is said during it;
 - `run(p)`: what it shows, using the calls below.
 
-Before every step the player calls `reset()`, which returns the scene to its neutral state, and the step then draws its whole state from there, because the audience reaches a step forward, backward, from the timeline or by `#N`. Write the state as CSS classes the step turns on: an element that stays on screen keeps its class and its transition carries it to the new state, so the master image continues instead of restarting.
+`reset()` is a function you write in the `lesson({...})` object: it returns the scene to its neutral state by clearing every class the steps turn on. The player calls it before every step, and the step then draws its whole state from there, because the audience reaches a step forward, backward, from the timeline or by `#N`. Write the state as CSS classes the step turns on: an element that stays on screen keeps its class and its transition carries it to the new state, so the master image continues instead of restarting. A class that `reset()` misses stacks from step to step, and going back, jumping or opening `#N` shows a wrong scene.
 
 `ui` in `lesson.js` translates the controls into the lesson's language. `pace` sets the default pace (1.2 runs everything 20% faster).
 
@@ -28,7 +28,7 @@ Before every step the player calls `reset()`, which returns the scene to its neu
 
 The caption is what the presenter says, shown below the animation; it is the lesson's single source of what is said. HTML is allowed (`<em>` takes the accent color, `<b>` bold). Keep a caption within two lines at 16:9, about 140 characters; for longer speech, split the step or change the caption during it with `p.later(() => p.caption('…'), ms)`. The band keeps room for `--caption-lines` lines; raise it in `lesson.css` rather than letting captions grow.
 
-Continuous play waits for the caption to be read: 1.4 s plus 55 ms per character from when the last caption appeared, at 1×.
+The viewer can switch captions off, as in a live talk where the presenter speaks, so the scene must make sense without them. Continuous play still waits the caption's reading time when they are off, the time the presenter takes to say it: 1.4 s plus 55 ms per character from when the last caption appeared, at 1×. The browser remembers whether captions are on and the speed.
 
 ## Animations and continuous play
 
@@ -45,13 +45,13 @@ The speed control (0.75× to 2×) applies to everything: `later` and `hold` divi
 
 ## Screen rules
 
-- **Nothing written over the animation.** What is said goes in the captions. Text inside the scene is part of the image (a word the animation is about, a label the author asked for), never a sentence laid over it.
+- **Nothing written over the animation.** What is said goes in the captions. Text inside the scene is a label that is part of the image (the name of a part of the master image, a word the animation is about); sentences go in the captions.
 - **Nothing hidden behind the captions or the controls.** The stage, the captions and the controls are three rows that never overlap; keep every layer of the scene inside `#stage` (no `position: fixed`). Check it rendered at 16:9 and on a narrow screen (`build.md`, Reviewing the rendered part).
 - **Offline.** Every font, library, image and sound is a local file in the folder; no link points to the internet.
 
 ## The look
 
-The tokens at the top of `lesson.css` (palette, `--font`, `--font-title`) set the look. They come from the author's visual style guide; without one, propose them in the first part (`build.md`, Style). A font is a local file in `fonts/`, declared with `@font-face`; a font from a web service is downloaded into `fonts/`, when its license allows, not linked.
+The tokens at the top of `lesson.css` (palette, `--font`, `--font-title`) set the look. They come from the author's visual style guide; without one, propose them in the first part (`build.md`, Style). A font is a local file in `fonts/`, declared with `@font-face`; a font from a web service is downloaded into `fonts/`, when its license allows and the author approves the download, not linked.
 
 ## Assets
 
@@ -59,7 +59,7 @@ Images, fonts, sounds and libraries live in the lesson's folder (`img/`, `fonts/
 
 ## A 3D library
 
-The template has none. When a piece calls for 3D, add the library as a local copy in `lib/`, loaded with a plain `<script src="lib/…">` before `lesson.js` (no `defer`, no `async`). Use a build that sets a global (`THREE` for Three.js); check in the library's current documentation which file that is. A module that uses `import` doesn't load from a page opened by double click, and the export can't follow its imports. Draw on a `<canvas class="scene">` inside `#stage`, size it to `player.stage` when the stage resizes, and let each step set the targets the render loop moves toward, as with CSS classes. Text drawn on a canvas waits for `document.fonts.ready`.
+The template has none. When a piece calls for 3D, add the library as a local copy in `lib/`, loaded with a plain `<script src="lib/…">` before `lesson.js` (no `defer`, no `async`). Downloading the library is a step the author approves. Use a build that sets a global; check in the library's current documentation or repository which file that is. A module that uses `import` doesn't load from a page opened by double click, and the export rejects it. Three.js shipped its global build (`build/three.min.js`, which sets `THREE`) up to r160, the npm package `three@0.160.0`; r161 removed it and later releases ship only modules. So either use r160, or, when the piece needs a later release, bundle the modules it uses into one file that sets a global (an IIFE bundle) and keep that file in `lib/`. Draw on a `<canvas class="scene">` inside `#stage`, size it to `player.stage` when the stage resizes, and let each step set the targets the render loop moves toward, as with CSS classes. Text drawn on a canvas waits for `document.fonts.ready`.
 
 ## Export
 
