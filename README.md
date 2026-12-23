@@ -9,7 +9,7 @@ Most AI-made slides, lessons and texts start from a blank page and a vague promp
 | Skill | You bring | You get |
 |---|---|---|
 | **narrative** | Someone who must decide, understand or act, and what you know about them, with or without a proposal | A proposal to choose from three paths when you have none, the arc with each of their fears answered, then the story in prose, ready to become a deck, a talk, a video or a memo |
-| **deck** | A message to get across, plus any notes, data or a draft | The central idea, the arc, the text of every slide, visual concepts, then the built deck |
+| **deck** | A message to get across, plus any notes, data or a draft | The central idea, the arc, the text of every slide, visual concepts, then the deck built a few slides at a time, each block approved before the next |
 | **lesson** | A subject to teach, plus any material, an earlier version or a style guide | The big message, the concepts in order, how to explain and check each one with one master image, then the lesson built part by part |
 | **essay** | An argument to make, plus loose ideas, sources or a draft | The central idea, the arc, one line per paragraph, a sample in your voice, then the full text |
 

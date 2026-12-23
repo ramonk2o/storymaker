@@ -1,6 +1,6 @@
 # Build
 
-Used in step 7.
+Used in step 7, before the first block and for each block.
 
 ## Choosing how to build
 
@@ -10,19 +10,21 @@ Used in step 7.
 - Offer up to four options, numbered, each with one pro and one con for this deck, and recommend one with the reason. One option always exists: the approved plan as a specification the user builds from by hand or pastes into another tool, with a warning that external tools often alter the data.
 - If the chosen option needs a file the user hasn't given (a template), ask for it before building.
 
-## Building
+## Building a block
 
-The two gates are the specification: the approved slide text with the Gate 2 changes, the concept and the illustration plan. No rewritten titles, added slides, swapped forms or text the plan doesn't have, such as speaker notes, except an animated page's captions. For an animated page, read `animated-page.md` before building.
+The two gates are the specification: the approved slide text with the Gate 2 changes, the concept and the illustration plan, plus the learnings log. No rewritten titles, added slides, swapped forms or text the plan doesn't have, such as speaker notes, except an animated page's captions. For an animated page, read `animated-page.md` before the first block.
 
-## Reviewing the rendered deck
+Each block is added to the same deck, which grows block by block; a block that comes after an approved one leaves it as it is. When the chosen option can't build slides (a specification the user builds from by hand or pastes into another tool), a block is its slides' text and a sketch of each, drawn as the Gate 2 sample was.
 
-Look at images or a preview of the slides, not only the code or text behind them, and fix before handing it over:
-- **Against the plan:** every slide present, the exact text, correct data, the planned form and highlight.
+## Reviewing the rendered block
+
+Look at images or a preview of the block's slides, not only the code or text behind them, and fix before showing it:
+- **Against the plan:** every slide of the block present, the exact text, correct data, the planned form and highlight.
 - **Form:** text cut off, overflowing or overlapping (on an animated page, the slide text over the scene or anything behind the captions or controls, at 16:9 and on a narrow screen); type too small for the format; weak contrast; a color meaning two things.
-- **The concept** holds across the deck.
+- **The concept** holds across this block and the approved ones: the same kind of information in the same form, the same color for the same meaning.
 
 Fix what is only form; anything that changes content is a proposal. Tell the user what you fixed. If you can't see the rendered result (a specification for another tool, a file the session can't render), hand this review over as a checklist for the user.
 
-## After the user sees it
+## The user's corrections
 
-The user judges the deck. Apply their fixes in the built deck, slide by slide, instead of rebuilding it, so what was already right stays as it is.
+Apply the user's corrections in the built block, slide by slide, instead of rebuilding it, so what was already right stays as it is. The same goes for the fixes accepted after the final cold reader.

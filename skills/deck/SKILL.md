@@ -77,6 +77,18 @@ Read `references/visual.md`. Two messages:
 1. **Concepts:** the forms the deck's kinds of information take, and two or three visual concepts built on them, one recommended.
 2. Once the user picks one: **the illustration plan** for every slide, the text changes it needs (marked), and a sample of two or three slides drawn in the concept. Ask for approval of the concept, the plan, the text changes and the sample: Gate 2.
 
-## 7. Build
+## 7. Build, in blocks
 
-Read `references/build.md`. Offer the build options the session has (among them the skill's animated page, `assets/animated-page/`, when the session can write files and see a page rendered), build from the two gates as the specification, review the rendered deck, and hand it over. The user then judges it; their fixes go into the built deck. The deck is done when the user is satisfied with it; an animated page is then exported to one file that runs offline, with `scripts/export.py` (`references/animated-page.md`, Export).
+Read `references/build.md`. Offer the build options the session has (among them the skill's animated page, `assets/animated-page/`, when the session can write files and see a page rendered); the two gates are the specification. With the options, show how the deck is cut into blocks: two to five slides each, following the arc's parts; a part longer than five slides is split where an idea ends, and a part of one slide joins a neighbor.
+
+For each block, in order:
+1. Reread the learnings log.
+2. Build the block finished, text and visual together, and review it rendered.
+3. Show it and ask for its approval, in one message: the block's one stop.
+4. When the user corrects it, apply the corrections, write each to the log as a learning for the later blocks, and ask again. The next block waits for the approval; a block is approved as a gate is, and is then closed.
+
+**Learnings log.** A file `learnings.md` in the deck's working folder when the session can write files, otherwise a list kept in the conversation and restated before each block. Each learning is a general rule drawn from a correction ("labels on the bars, no legend"), not the fix itself. Apply it to the blocks still to build; when it would change an approved block, propose the change, marked, and wait for approval.
+
+**Going on to the end.** Only the user can ask for it; never propose skipping the stops. The remaining blocks are then built and reviewed without stops, except when an approved decision must change, which is proposed and waits, and the skill stops again at the final approval.
+
+After the last block, read `references/cold-reader.md` and run the cold reader on the whole deck. In one message: its answers next to what the deck intends, with the fixes you propose. Apply the fixes the user accepts, then ask for the final approval of the deck. Only then is an animated page exported to one file that runs offline, with `scripts/export.py` (`references/animated-page.md`, Export).
