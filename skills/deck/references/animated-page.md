@@ -4,7 +4,7 @@ Used in step 7 when the deck is built as an animated page: an HTML page that run
 
 ## The files
 
-Copy the template's folder into the deck's working folder, then fill it. It opens by double click, with no server.
+Copy the template's folder into the deck's working folder before the first block, then fill it block by block: each block adds its slides, steps and scene to the same folder, so the page always holds every block built so far. It opens by double click, with no server.
 
 - `index.html`: the page. Set `<title>` and `<html lang>` (the deck's language), and write the scene, the markup the deck animates, in place of the template's `<svg class="art">`, inside the slide in `<main id="stage">`.
 - `lesson.js`: the parts, their slides and steps, and the captions.
@@ -19,7 +19,7 @@ Every slide of the plan is on the page, with its approved title as the heading a
 
 ## Steps and blocks
 
-`lesson.js` calls `lesson({...})` once. Its `blocks` are the arc's parts, each with its `name` (shown on the timeline) and its `steps`; one step is one moment the presenter advances to, and a slide has one step or more. Number keys reach the first nine blocks. A step has:
+`lesson.js` calls `lesson({...})` once. Its `blocks` are the arc's parts (the player's blocks, not the blocks the deck is built in), each with its `name` (shown on the timeline) and its `steps`; one step is one moment the presenter advances to, and a slide has one step or more. Number keys reach the first nine blocks. A step has:
 - `label`: its short name, shown when hovering the timeline;
 - `caption`: what is said during it;
 - `run(p)`: what it shows, using the calls below.
@@ -50,7 +50,7 @@ The speed control (0.75× to 2×) applies to everything: `later` and `hold` divi
 ## Screen rules
 
 - **Nothing written over the animation.** The slide's text goes in its area, what is said in the captions. Text inside the scene is a label that is part of the image (the name of a part, a figure the animation shows); sentences go in the text area or the captions.
-- **Nothing hidden behind the captions or the controls.** The stage, the captions and the controls are three rows that never overlap, and inside the stage the text area and the scene never overlap; keep every layer of the scene inside its area of `#stage` (no `position: fixed`). Check it rendered at 16:9 and on a narrow screen (`build.md`, Reviewing the rendered deck). An approved body that doesn't fit its area at a legible size isn't shrunk further or cut: propose a shorter text to the user, since the text was closed at Gate 1.
+- **Nothing hidden behind the captions or the controls.** The stage, the captions and the controls are three rows that never overlap, and inside the stage the text area and the scene never overlap; keep every layer of the scene inside its area of `#stage` (no `position: fixed`). Check it rendered at 16:9 and on a narrow screen (`build.md`, Reviewing the rendered block). An approved body that doesn't fit its area at a legible size isn't shrunk further or cut: propose a shorter text to the user, since the text was closed at Gate 1.
 - **Offline.** Every font, library, image and sound is a local file in the folder; no link points to the internet.
 
 ## The look
@@ -67,7 +67,7 @@ The template has none. When a piece calls for 3D, add the library as a local cop
 
 ## Export
 
-At close, once the user is satisfied, run:
+Only after the final approval of the deck (step 7), run:
 
 ```
 python3 <this skill's folder>/scripts/export.py <deck folder>

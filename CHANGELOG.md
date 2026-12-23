@@ -15,6 +15,7 @@ applied to how the skills behave.
 ### Changed
 
 - deck, essay: a story whose final form is still open is pointed to the narrative skill.
+- deck: builds the deck in blocks of two to five slides, each shown finished and approved before the next. What you correct is noted as a learning and applied to the later blocks, and you can ask it to go on to the end without stops. Before your final approval, a reader who never saw the conversation reads the whole deck; an animated page is exported only then.
 - deck, essay, lesson: the stress test is gone. The skill now checks its own plan before showing it and tells you only what needs your decision, and the cold reader also says why the piece might not work.
 
 ## [0.9.0] - 2026-11-29
