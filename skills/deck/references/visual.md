@@ -4,7 +4,7 @@ Used in step 4, to draw the concepts, and in step 5, to give each slide of a blo
 
 ## The guide
 
-The identity material the user brought (a visual guide, a brand manual, a template, decks they liked) binds every concept: its colors, fonts and mandatory elements. The concepts then differ in how they draw the forms below (style, composition, a guiding image), not in the forms or the brand. Without such material, give each concept its own palette and font pairing.
+The identity material the user brought (a visual guide, a brand manual, a template, decks they liked) binds every concept: its colors, fonts and mandatory elements. The concepts then differ in how they draw the forms below (style, composition, a guiding image), not in the forms or the brand. Without such material, or an answer about whether there is any, give each concept its own palette and font pairing.
 
 ## Forms
 
