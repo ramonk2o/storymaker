@@ -27,7 +27,7 @@ A text is about to reach you as [how it reaches them]. Before it is written, her
 Read it as that person would, and answer briefly:
 1. In one sentence, what does this text want you to think or do?
 2. Where would you stop reading, or where does it seem to jump ahead or go back?
-3. What would you doubt or resist, and why?
+3. What would you doubt or resist, and why? If you changed nothing after this, what would be the most likely reason?
 4. What does it assume you know that you don't?
 5. After reading it, what would you think or do?
 

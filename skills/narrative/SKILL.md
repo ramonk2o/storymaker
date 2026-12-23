@@ -81,7 +81,10 @@ Frameworks: [the ones the arc follows]
 - It answers every fear at a named point.
 - It ends with what the listener must do or take away, and a next step.
 
-Then the stress test, in the same message: open with the pre-mortem, "The story was told and [the listener] said no. Why?" Give the two or three most likely reasons, each grounded in the material (a fragile figure, a claim without evidence, a jump in the reasoning), with how the arc answers it. Then check the arc against the four rules above, that no point could go with nothing lost, and that every fact traces to the material or the user. Each failure changes the arc, or is left on purpose and the user is told.
+Before showing it, check it and fix what fails; tell the user only what needs their decision:
+- The arc follows the four rules above.
+- No point could go with nothing lost.
+- Every fact traces to the material or the user.
 
 Ask what to adjust, saying that the approval comes after the cold reader. Once the user has adjusted the arc, or has nothing to change, read `references/cold-reader.md` and run the cold reader on the arc they reviewed. Then, in one message: its answers next to what the story intends, and the arc with its fixes marked in it. Ask for approval of the arc: Gate 2.
 

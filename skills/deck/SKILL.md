@@ -50,8 +50,6 @@ Three to five arguments that hold up the central idea, each with the concrete el
 
 The order in which the arguments reach the audience, as parts, each with its job in the story. When the user gave an order, that is the arc; a different one is a marked alternative with its reason, next to theirs. Otherwise, propose two or three arcs, one recommended.
 
-Then the stress test on the recommended arc, in the same message (again on the user's arc, if they pick another): open with the pre-mortem, "The deck was received and nothing changed. Why?" Give the two or three most likely reasons for this deck and this audience, each grounded in the material (a fragile figure, a claim without evidence, a jump in the reasoning) and with how the arc answers it. Each one changes the arc, or is left on purpose and the user is told.
-
 ## 5. Slide text — Gate 1
 
 Write the text of every slide in one message, grouped under the arc's parts:
@@ -64,7 +62,12 @@ I. [Part] — its job
 
 - One idea per slide: a title that needs an "and" is probably two slides. The body proves the title, nothing more.
 - Density follows the format: presented live, short phrases the presenter talks over; read alone, each slide explains itself.
-- Before showing it, read only the titles, in order: they must tell the story on their own.
+
+Before showing it, check it and fix what fails; tell the user only what needs their decision:
+- The titles alone, read in order, tell the story.
+- Every fact traces to the material or the user.
+- Every argument kept in step 3 is there, with its concrete element.
+- The text leads to what the audience should understand or do.
 
 The user adjusts the text. Then read `references/cold-reader.md` and run the cold reader on the text the user reviewed. Then, in one message: its answers next to what the deck intends, with the fixes you propose, and the text of every slide with the fixes that went straight in marked in it. Ask for approval of the slide text: Gate 1. `[TO CONFIRM]` items may pass Gate 1 if the user agrees.
 

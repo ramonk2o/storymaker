@@ -50,8 +50,6 @@ Three to five arguments that hold up the central idea, each with the concrete el
 
 The order in which the arguments reach the reader, as parts, each with its job in the story. When the user gave an order (in a draft, too), that is the arc; a different one is a marked alternative with its reason, next to theirs. Otherwise, propose two or three arcs, one recommended.
 
-Then the stress test on the recommended arc, in the same message (again on the user's arc, if they pick another): open with the pre-mortem, "The text was read and nothing changed. Why?" Give the two or three most likely reasons for this text and this reader, each grounded in the material (a fragile fact, a claim without evidence, a jump in the reasoning, a point the reader stops reading before) and with how the arc answers it. Each one changes the arc, or is left on purpose and the user is told.
-
 ## 5. Outline and voice — the gate
 
 Write the outline in one message: the title, then one line per paragraph, grouped under the arc's parts:
@@ -63,7 +61,12 @@ I. [Part] — its job
 ```
 
 - One idea per paragraph: a line that needs an "and" is probably two paragraphs.
-- Before showing it, read only the lines, in order: they must carry the argument on their own.
+
+Before showing it, check it and fix what fails; tell the user only what needs their decision:
+- The lines alone, read in order, carry the argument.
+- Every fact traces to the material or the user.
+- Every argument kept in step 3 is there, with its concrete element.
+- The text leads to what the reader should understand or do.
 
 The user adjusts the outline. Then read `references/cold-reader.md` and run the cold reader on the outline the user reviewed. Then, in one message: its answers next to what the text intends, the outline with its fixes marked in it, and the voice sample: one or two paragraphs of the outline written in the voice from step 1 (read `references/patterns.md` first, and when the user named an author, `references/voice.md`), with the traits it follows named above it: tone, sentence rhythm, how it argues, how it uses examples. Ask for approval of the outline and the sample: the gate.
 

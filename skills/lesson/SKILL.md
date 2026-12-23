@@ -58,8 +58,6 @@ Break each block into atoms: concepts that can't be split further for this audie
 
 Cut, merge and order the atoms into the timeline: the opening, then the blocks with their atoms, each built on the ones before, detail only where the audience needs it. Mark with 💡 what you changed on your own, and point out the atoms that are too abstract for this audience. A technical word that is another lesson's subject gets a plain synonym here: offer two or three. The timeline fits the duration from step 1: give each block its minutes, and cut to fit.
 
-Then the stress test on the timeline, in the same message: open with the pre-mortem, "The lesson was given and the audience left without the molecule. Why?" Give the two or three most likely reasons for this lesson and this audience (a jump between atoms, a word used before it is explained, too much at once), each with how the timeline answers it.
-
 ## 5. How to explain
 
 First look for one master image: a single scene, object or example that runs through the whole lesson, each concept a moment in it, because the audience keeps one image better than many. Use isolated visuals only when the subject doesn't allow one, and say why. Then, for each concept: an analogy, a memorable sentence and the visual (its moment in the master image). Say where the image simplifies the technique, and leave the call to the author. For a long lesson, go block by block.
@@ -71,6 +69,7 @@ The moments that check the audience is following: a question, a quiz, a provocat
 ## 7. Timeline — Gate 1
 
 Before showing it:
+- **Timeline.** Check that every atom kept in step 4 is there and that no word is used before it is explained. Fix what fails, and tell the author only what needs their decision.
 - **Facts.** Check every fact and figure the lesson states (a real case, a reference value, a technical claim) at its original, authoritative source (the ruling, the study, the standard, the document), never at a report, a summary, a research agent's answer or your memory, which can carry the error. One whose source you can't reach stays `[TO CONFIRM]`, and the author is told.
 - **Cold reader.** Read `references/cold-reader.md` and run it on the timeline with its explanations.
 

@@ -28,7 +28,7 @@ Read it as that person would, and answer briefly:
 1. In one sentence, what does this deck want you to think or do?
 2. What would you remember tomorrow?
 3. Where did you stop following, or where did it seem to jump ahead or go back?
-4. What would you doubt or resist, and why?
+4. What would you doubt or resist, and why? If you changed nothing after this, what would be the most likely reason?
 5. What would you do next?
 
 Answer only from what is in front of you; don't guess what the author meant.
