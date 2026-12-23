@@ -68,7 +68,7 @@ The moments that check the audience is following: a question, a quiz, a provocat
 
 ## 7. Timeline — Gate 1
 
-Before showing it:
+Before showing it, in this order:
 - **Timeline.** Check that every atom kept in step 4 is there and that no word is used before it is explained. Fix what fails, and tell the author only what needs their decision.
 - **Facts.** Check every fact and figure the lesson states (a real case, a reference value, a technical claim) at its original, authoritative source (the ruling, the study, the standard, the document), never at a report, a summary, a research agent's answer or your memory, which can carry the error. One whose source you can't reach stays `[TO CONFIRM]`, and the author is told.
 - **Cold reader.** Read `references/cold-reader.md` and run it on the timeline with its explanations.
