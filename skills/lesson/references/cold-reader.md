@@ -27,7 +27,7 @@ You are [audience profile].
 Follow it as that person would, and answer briefly:
 1. In one sentence, what did this lesson teach you?
 2. Explain it back as you would to a friend.
-3. Where did you get lost, or where was a word or an idea used before it was explained?
+3. Where did you get lost, or where was a word or an idea used before it was explained? If you had forgotten this lesson by next week, what would be the most likely reason?
 4. Which image or comparison would you keep, and did any of them confuse you?
 5. Which question along the way could you not answer at that point, and why?
 
