@@ -1,6 +1,6 @@
 # Animated page
 
-Used in step 7 when the deck is built as an animated page: an HTML page that runs the deck step by step, each slide's approved text in an area of its own and the animation illustrating beside it, with the speaker notes as captions below it and controls under them. The template is `../assets/animated-page/`; the export script is `../scripts/export.py`.
+Used in step 5 when the deck is built as an animated page: an HTML page that runs the deck step by step, each slide's text in an area of its own and the animation illustrating beside it, with the speaker notes as captions below it and controls under them. The template is `../assets/animated-page/`; the export script is `../scripts/export.py`.
 
 ## The files
 
@@ -15,7 +15,7 @@ The template's slide text, scene, steps and captions are a placeholder showing t
 
 ## The slide text
 
-Every slide of the plan is on the page, with its approved title as the heading and its body as the screen text, exactly as Gate 1 approved them with the Gate 2 changes. Write them in `slides` in `lesson.js`; a body may hold `<p>`, `<ul>` and `<em>` (the accent color). The text stays on screen for all the slide's steps, in its own area: beside the animation on a wide screen, above it on a tall one. `slide(text, ...steps)` wraps a slide's steps: each shows the text before running, and a slide that wasn't on screen fades in and makes continuous play wait to read it.
+Every slide of the block is on the page, with its approved title as the heading and the body written for the block (`build.md`, Writing the text) as the screen text. Write them in `slides` in `lesson.js`; a body may hold `<p>`, `<ul>` and `<em>` (the accent color). The text stays on screen for all the slide's steps, in its own area: beside the animation on a wide screen, above it on a tall one. `slide(text, ...steps)` wraps a slide's steps: each shows the text before running, and a slide that wasn't on screen fades in and makes continuous play wait to read it.
 
 ## Steps and blocks
 
@@ -30,7 +30,7 @@ Every slide of the plan is on the page, with its approved title as the heading a
 
 ## Captions
 
-The caption is what the presenter says, shown below the animation: the deck's speaker notes. The plan has none, so write them in the build: what the presenter says during each step, drawn from the approved slide text and the material, with no fact, figure or claim the plan doesn't have. HTML is allowed (`<em>` takes the accent color, `<b>` bold). Keep a caption within two lines at 16:9, about 140 characters; for longer speech, split the step or change the caption during it with `p.later(() => p.caption('…'), ms)`. The band keeps room for `--caption-lines` lines; raise it in `lesson.css` rather than letting captions grow.
+The caption is what the presenter says, shown below the animation: the deck's speaker notes. Write them with the block: what the presenter says during each step, drawn from the slide's text and the material, with no fact, figure or claim beyond them. HTML is allowed (`<em>` takes the accent color, `<b>` bold). Keep a caption within two lines at 16:9, about 140 characters; for longer speech, split the step or change the caption during it with `p.later(() => p.caption('…'), ms)`. The band keeps room for `--caption-lines` lines; raise it in `lesson.css` rather than letting captions grow.
 
 The viewer can switch captions off, as in a live talk where the presenter speaks, so the slide must make sense without them. Continuous play still waits the caption's reading time when they are off, the time the presenter takes to say it: 1.4 s plus 55 ms per character from when the last caption appeared, at 1×. The browser remembers whether captions are on and the speed.
 
@@ -45,12 +45,12 @@ The speed control (0.75× to 2×) applies to everything: `later` and `hold` divi
 
 ## Title and summary screens
 
-`p.title(kicker, title, subtitle)` shows a title screen; `p.summary(kicker, heading, [items])` shows numbered items one by one. The slide's text area and the scene fade out while either is on, so use them only for a slide whose approved text they show whole and that has no animation: a cover or a closing as a title screen, a slide whose body is a list as a summary. A cover or closing whose approved text doesn't fit those slots is a normal slide. A step that shows one sets `shown = null`, so the next slide's text fades back in.
+`p.title(kicker, title, subtitle)` shows a title screen; `p.summary(kicker, heading, [items])` shows numbered items one by one. The slide's text area and the scene fade out while either is on, so use them only for a slide whose text they show whole and that has no animation: a cover or a closing as a title screen, a slide whose body is a list as a summary. A cover or closing whose text doesn't fit those slots is a normal slide. A step that shows one sets `shown = null`, so the next slide's text fades back in.
 
 ## Screen rules
 
 - **Nothing written over the animation.** The slide's text goes in its area, what is said in the captions. Text inside the scene is a label that is part of the image (the name of a part, a figure the animation shows); sentences go in the text area or the captions.
-- **Nothing hidden behind the captions or the controls.** The stage, the captions and the controls are three rows that never overlap, and inside the stage the text area and the scene never overlap; keep every layer of the scene inside its area of `#stage` (no `position: fixed`). Check it rendered at 16:9 and on a narrow screen (`build.md`, Reviewing the rendered block). An approved body that doesn't fit its area at a legible size isn't shrunk further or cut: propose a shorter text to the user, since the text was closed at Gate 1.
+- **Nothing hidden behind the captions or the controls.** The stage, the captions and the controls are three rows that never overlap, and inside the stage the text area and the scene never overlap; keep every layer of the scene inside its area of `#stage` (no `position: fixed`). Check it rendered at 16:9 and on a narrow screen (`build.md`, Reviewing the rendered block). A body that doesn't fit its area at a legible size isn't shrunk further or cut off: write it shorter before showing the block; in an approved block, propose the shorter text.
 - **Offline.** Every font, library, image and sound is a local file in the folder; no link points to the internet.
 
 ## The look
@@ -67,7 +67,7 @@ The template has none. When a piece calls for 3D, add the library as a local cop
 
 ## Export
 
-Only after the final approval of the deck (step 7), run:
+Only after the final approval of the deck (step 5), run:
 
 ```
 python3 <this skill's folder>/scripts/export.py <deck folder>
