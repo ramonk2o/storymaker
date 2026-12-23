@@ -6,11 +6,11 @@
 const $ = sel => document.querySelector(sel);
 const on = (...sels) => sels.forEach(s => document.querySelectorAll(s).forEach(el => el.classList.add('on')));
 
-// The slides' approved text, title and body, exactly as the gates approved it. A body may hold
-// <p>, <ul> and <em> (the accent color).
+// The slides' text: the approved title and the body written for the slide's block. A body may
+// hold <p>, <ul> and <em> (the accent color).
 const slides = {
   first: { title: 'Slide title: a sentence that states the slide’s point',
-           body: '<p>The body as the audience reads it, exactly as approved.</p>' },
+           body: '<p>The body as the audience reads it.</p>' },
   second: { title: 'Another slide title that states its point',
             body: '<ul><li>A short phrase the presenter talks over</li><li>Another one</li></ul>' },
 };

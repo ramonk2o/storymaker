@@ -1,14 +1,14 @@
 # Visual
 
-Used in step 6. The visual starts from one concept that organizes how the whole deck looks, because a slide that solves its visual alone turns the deck into a collage.
+Used in step 4, to draw the concepts, and in step 5, to give each slide of a block its form. The visual starts from one concept that organizes how the whole deck looks, because a slide that solves its visual alone turns the deck into a collage.
 
 ## The guide
 
-The identity material the user brought (a visual guide, a brand manual, a template, decks they liked) binds every concept: its colors, fonts and mandatory elements. The concepts then differ in how they draw the forms below (style, composition, a guiding image), not in the forms or the brand. Without such material, ask in the concepts message whether there is one, and give each concept its own palette and font pairing.
+The identity material the user brought (a visual guide, a brand manual, a template, decks they liked) binds every concept: its colors, fonts and mandatory elements. The concepts then differ in how they draw the forms below (style, composition, a guiding image), not in the forms or the brand. Without such material, give each concept its own palette and font pairing.
 
 ## Forms
 
-List the kinds of information the slides carry and give each the form that shows it at a glance, chosen by what the slide's title claims, not by the shape of the data:
+Give each slide the form that shows its information at a glance, chosen by what the slide's title claims, not by the shape of the data:
 
 | The slide shows… | Form |
 |---|---|
@@ -23,30 +23,16 @@ List the kinds of information the slides carry and give each the form that shows
 | One number that matters | The number large, with what it compares to |
 | An abstract idea (a vision, a goal, a risk) | A concrete metaphor, within the concept |
 
-The same kind of information takes the same form everywhere in the deck, the same color always means the same thing, and one highlight color marks what each title claims. Layouts vary with each slide's job, within the concept.
+The same kind of information takes the same form everywhere in the deck: a kind already drawn in the approved concept or in an earlier block keeps its form. The same color always means the same thing, and one highlight color marks what each title claims. Layouts vary with each slide's job, within the concept. An illustration that only fills the slide goes.
 
 ## Concepts
 
-Propose two or three, one recommended. For each:
+Pick two or three slides from the approved titles, the densest among them (the one whose content line brings the most to show), and draw every concept on those same slides, so the user compares looks and not contents. Propose two or three concepts, one recommended. For each:
 - a short name and the idea in one sentence (to calibrate, not to copy: "the deck as a route map, each part a stop on the way"; "only simple geometric shapes, so the data becomes shape"; "a sober system of color and grid");
-- how it draws each kind of information in this deck, using the forms above;
+- the slides drawn in it, at low fidelity: inline, when the session can show an image or a page; otherwise a precise description of each (what is where, form, color, type, the text on it);
 - palette and fonts, from the guide when there is one;
 - why it serves the central idea, and its risk.
 
-Before recommending one, check that it works on the densest slide, fits the guide and can be built with what this session can make slides with: read `build.md`, Choosing how to build, to find out.
+The drawn slides carry their approved titles and a draft of their text, written as `build.md` says (Writing the text). Tell the user it is a draft: picking a concept approves the look, and the text is approved with its block.
 
-## Illustration plan
-
-Once the user picks a concept, plan every slide:
-
-```
-[N]. [Title]
-  Form: … · Shows: [the exact content or data] · Highlight: …
-  Text change (proposed): [approved text] → [new text] — [why]
-```
-
-Each illustration shows what its title claims; one that only fills the slide goes. A text change line appears only when the illustration needs it (a label in place of a sentence, words the drawing now carries) and stays marked until the user approves it, since the text was closed at Gate 1.
-
-## Sample
-
-With the plan, draw two or three slides in the concept, the densest among them, at low fidelity: inline, when the session can show an image or a page; otherwise as a precise description of each. The sample tests the concept and the plan, not the deck, so it is a sketch, not the built file.
+Before showing a concept, check that it works on the densest slide, fits the guide and can be built with the options you offer (`build.md`, Choosing how to build); say so when one of them can't build it.
