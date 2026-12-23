@@ -1,6 +1,6 @@
 # Storytelling frameworks, by step
 
-Each framework is a lens, not a template: apply the ones whose "when" fits the story.
+Apply the frameworks whose "when" fits the story.
 
 ## Step 2: central idea
 
