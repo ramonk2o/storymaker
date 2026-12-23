@@ -50,7 +50,7 @@ The speed control (0.75× to 2×) applies to everything: `later` and `hold` divi
 ## Screen rules
 
 - **Nothing written over the animation.** The slide's text goes in its area, what is said in the captions. Text inside the scene is a label that is part of the image (the name of a part, a figure the animation shows); sentences go in the text area or the captions.
-- **Nothing hidden behind the captions or the controls.** The stage, the captions and the controls are three rows that never overlap, and inside the stage the text area and the scene never overlap; keep every layer of the scene inside its area of `#stage` (no `position: fixed`). Check it rendered at 16:9 and on a narrow screen (`build.md`, Reviewing the rendered deck). An approved body that doesn't fit its area at a legible size isn't shrunk further or cut: propose a shorter text to the user, since the text was closed at Gate 1.
+- **Nothing hidden behind the captions or the controls.** The stage, the captions and the controls are three rows that never overlap, and inside the stage the text area and the scene never overlap; keep every layer of the scene inside its area of `#stage` (no `position: fixed`). Check it rendered at 16:9 and on a narrow screen (`build.md`, Reviewing the rendered block). An approved body that doesn't fit its area at a legible size isn't shrunk further or cut: propose a shorter text to the user, since the text was closed at Gate 1.
 - **Offline.** Every font, library, image and sound is a local file in the folder; no link points to the internet.
 
 ## The look
