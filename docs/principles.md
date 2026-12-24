@@ -1,6 +1,6 @@
 # storymaker principles
 
-Storymaker's skills help with work that tells a story: a presentation that carries a message, a lesson that builds understanding one concept at a time, an essay that takes its reader through an argument, a narrative that moves a specific person to a decision. Each skill plans the story with the user before making the piece, and checks it with a reader who never saw the conversation. A piece with no story to tell, such as slides that only support a meeting, is left out. This file holds the principles every skill follows, the principles specific to each skill, and the questions for judging a change. A change that breaks a principle is a design decision and needs the maintainer's explicit agreement.
+Storymaker's skills help with work that tells a story: a presentation that carries a message, a lesson that builds understanding one concept at a time, an essay that takes its reader through a thesis, a story, a question or a contemplation, a narrative that moves a specific person to a decision. Each skill plans the story with the user before making the piece, and checks it with a reader who never saw the conversation. A piece with no story to tell, such as slides that only support a meeting, is left out. This file holds the principles every skill follows, the principles specific to each skill, and the questions for judging a change. A change that breaks a principle is a design decision and needs the maintainer's explicit agreement.
 
 ## Taking a request
 
@@ -41,9 +41,9 @@ Each skill adds a section here when it is created, with the principles that appl
 ### essay
 
 - **Started only by its name.** The essay runs only when the user or another skill calls it by name, so that other skills can start it and whether a text gets planned is a caller's choice, not a description's; its description says so. If it still starts from a subject alone, the offer of principle 2 applies.
-- **Where its gate sits.** One gate, on the outline of every paragraph with a sample passage in the chosen voice, before writing, because the argument's order and weight are decided in the outline, a text written on an outline that later moves is rewritten whole, and a voice is judged on real sentences, not on a description of it.
-- **The checks read the outline.** The skill's own check and the cold reader both run on the paragraph outline, before writing, because a flaw in the argument found in the written text costs the draft. After writing, the user judges.
-- **Traits, never passages.** A voice taken from an author is a few observable traits of their writing (tone, sentence rhythm, how they argue, how they use examples), imitated in new sentences, because the text must be the user's: no passage of theirs is reproduced or closely paraphrased, and no signature phrase is used.
+- **Where its gate sits.** One gate, on the outline of every paragraph with a sample passage in the chosen voice, before writing, because the order and weight of what the text says are decided in the outline, whatever drives it, a text written on an outline that later moves is rewritten whole, and a voice is judged on real sentences, not on a description of it.
+- **The checks read the outline.** The skill's own check and the cold reader both run on the paragraph outline, before writing, because a flaw in the outline found in the written text costs the draft. What the cold reader is asked follows what drives the essay: only a thesis has to convince, and a question or a contemplation may end open. After writing, the user judges.
+- **Traits, never passages.** A voice taken from an author is a few observable traits of their writing (tone, sentence rhythm, how they develop a thought, how they use examples), imitated in new sentences, because the text must be the user's: no passage of theirs is reproduced or closely paraphrased, and no signature phrase is used.
 
 ### lesson
 
