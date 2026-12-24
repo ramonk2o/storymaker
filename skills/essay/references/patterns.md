@@ -21,7 +21,7 @@ Never used on your own initiative.
 - **Instant answer:** a rhetorical question answered right away.
 - **Uniform rhythm:** sentences or paragraphs of the same length and shape.
 - **Summing-up ending:** a conclusion that sums up or restates the opening.
-- **Balance without position (thesis only):** weighs both sides and never chooses.
+- **Balance without position:** weighs both sides and never chooses. Applies only to a thesis; the other drivers may leave both sides open.
 - **Generic claim:** vague attribution ("experts say"), a hollow metaphor or aphorism, a sentence that would fit any topic.
 - **Forced intimacy:** treats the reader as a friend or conjures a shared scene ("Think of that colleague who…").
 - **Pleasing emphasis:** ad-copy tone, praising the reader, intensifiers that sell ("it matters, and it matters a lot").

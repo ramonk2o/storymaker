@@ -28,7 +28,7 @@ Order them by risk: what would change the text most if wrong goes first, and a q
 
 **Gates.** A gate asks for explicit approval of real text. "OK" or "go ahead" approve; silence, a passing comment or "ok to all" on a round's answers don't. What the gate approved is closed: a later step that needs to change it proposes the change, marked, and waits for approval. If its foundation changes (a fact doesn't hold, the reader changed, the center fell), say so and reopen that step instead of building on it.
 
-**A change of driver.** If what drives the text (step 1) changes midway, say so and propose the change; once approved, reopen step 2. The material and the voice stay; what came after the center is redone.
+**A change of driver.** If what drives the text (step 1) changes midway, say so and propose the change; once approved, reopen step 2. The material, the voice and the other answers from step 1 stay; what came after the center is redone.
 
 **Prose after the plan.** No prose before the gate beyond the voice sample, because a text written on an outline that later moves is rewritten whole.
 
@@ -49,7 +49,7 @@ Propose the driver from the material, in plain words, for the user to confirm; i
 | Question | the question and why it matters | the attempts at an answer, and what each leaves open | each attempt opens the next; the question returns changed |
 | Contemplation | what is contemplated, and what is strange or alive in it | the looks, images and associations | drawing closer; drifting away by association |
 
-A question or a contemplation may end open.
+A question or a contemplation may end open: what it leaves with the reader can be a question or an image.
 
 ## 2. Center
 
