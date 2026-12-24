@@ -11,7 +11,7 @@ applied to how the skills behave.
 ### Added
 
 - narrative: plans the story that moves a specific person to decide, understand or act. It gathers what they want, fear and believe; when you have no proposal, it offers three paths to choose from; then it writes the arc, with every fear answered at a named point, and has it read by a reader who never saw the conversation. Once you approve the arc, it writes the story in prose, ready to become a deck, a talk, a video or a memo. It runs only when called by name, by you or another skill.
-- essay: plans essays that don't argue. It proposes what drives the text (a thesis, a story, a question or contemplation), you confirm it, and each step asks for what that kind of text needs, such as scenes or images instead of arguments; a question or a contemplation may end open, and any essay can be built in fragments. Fiction and poetry are left out.
+- essay: plans essays that don't argue. It proposes what drives the text (a thesis, a story, a question or contemplation), you confirm it, and each step asks for what that kind of text needs, such as scenes or images instead of arguments; a question or a contemplation may end open, and any essay can be built in fragments. It may use images anyone would recognize, but asks you for the details of a scene you lived. Fiction and poetry are left out.
 
 ### Changed
 
