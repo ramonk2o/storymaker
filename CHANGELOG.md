@@ -8,6 +8,10 @@ applied to how the skills behave.
 
 ## [Unreleased]
 
+## [0.10.0] - 2026-12-28
+
+Adds the narrative skill, which plans the story that moves a specific person, lets the essay plan texts that don't argue, and has the deck approved and built in blocks.
+
 ### Added
 
 - narrative: plans the story that moves a specific person to decide, understand or act. It gathers what they want, fear and believe; when you have no proposal, it offers three paths to choose from; then it writes the arc, with every fear answered at a named point, and has it read by a reader who never saw the conversation. Once you approve the arc, it writes the story in prose, ready to become a deck, a talk, a video or a memo. It runs only when called by name, by you or another skill.
