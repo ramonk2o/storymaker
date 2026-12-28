@@ -11,13 +11,13 @@ Most AI-made slides, lessons and texts start from a blank page and a vague promp
 | **narrative** | Someone who must decide, understand or act, and what you know about them, with or without a proposal | A proposal to choose from three paths when you have none, the arc with each of their fears answered, then the story in prose, ready to become a deck, a talk, a video or a memo |
 | **deck** | A message to get across, plus any notes, data or a draft | The central idea, the title of every slide with what it brings, two or three drawn concepts to pick from, then the deck written and built a few slides at a time, each block approved before the next |
 | **lesson** | A subject to teach, plus any material, an earlier version or a style guide | The big message, the concepts in order, how to explain and check each one with one master image, then the lesson built part by part |
-| **essay** | An argument to make, plus loose ideas, sources or a draft | The central idea, the arc, one line per paragraph, a sample in your voice, then the full text |
+| **essay** | An argument, a story, a question or something to contemplate, plus loose ideas, sources or a draft | The center of the text, the arc, one line per paragraph, a sample in your voice, then the full text |
 
 **Use narrative when** a specific person must decide or act, and you don't know yet what will move them or what form it will take.
 **Use deck when** the presentation must change what an audience understands or does, live or read alone.
 **Use lesson when** you teach a subject to an audience, live or recorded, and want it to understand something new.
-**Use essay when** you want an essay, article, column or blog post that takes the reader through an argument.
-**Not for:** agendas, status updates, hands-on workshops, whole courses, summaries, minutes or proofreading.
+**Use essay when** you want an essay, article, column or blog post that argues a point, tells an experience, follows a question or contemplates something.
+**Not for:** agendas, status updates, hands-on workshops, whole courses, summaries, minutes, fiction, poetry or proofreading.
 
 ## How it works
 
